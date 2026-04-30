@@ -1,0 +1,29 @@
+{
+  "_comment": "Binary labels for the 11 original mock districts. Source: documented court rulings and political science literature only. 0=Fair, 1=Gerrymandered. These districts are held out as a test set and are NEVER used for training.",
+  "_sources": {
+    "NC-01": "League of Women Voters of N.C. v. Rucho (2019) — racial gerrymander struck down by NC Supreme Court",
+    "VA-07": "Bethune-Hill v. Virginia State Board of Elections (2017) — racial gerrymander, US Supreme Court ruling",
+    "FL-20": "League of Women Voters of Florida v. Detzner (2010) — challenged on racial gerrymandering grounds, irregular shape",
+    "TX-33": "Dallas-area district, documented Democratic packing gerrymander, highly irregular shape",
+    "IL-06": "1990s Rostenkowski-era gerrymander, irregular tentacled shape, well-documented in academic literature",
+    "CA-13": "East Bay compact district, no documented legal challenges, relatively regular shape",
+    "CO-02": "Mountain-district, irregular due to geography but no legal gerrymandering findings",
+    "NY-10": "Lower Manhattan / Brooklyn, compact urban district, no gerrymandering findings",
+    "OH-01": "Cincinnati metro, relatively compact, no major court challenges",
+    "PA-05": "2018 remedial map district post-League of Women Voters v. Commonwealth, drawn to be compact",
+    "WA-08": "Suburban Seattle / Cascades, geographically driven shape, no gerrymandering findings"
+  },
+  "labels": {
+    "NC-01": 1,
+    "VA-07": 1,
+    "FL-20": 1,
+    "TX-33": 1,
+    "IL-06": 1,
+    "CA-13": 0,
+    "CO-02": 0,
+    "NY-10": 0,
+    "OH-01": 0,
+    "PA-05": 0,
+    "WA-08": 0
+  }
+}

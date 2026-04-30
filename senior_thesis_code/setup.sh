@@ -1,0 +1,8 @@
+echo "Terminal 1 - Backend:"
+echo "  cd backend"
+echo "  source venv/bin/activate"
+echo "  python app.py"
+echo ""
+echo "Terminal 2 - Frontend:"
+echo "  cd frontend"
+echo "  npm run dev"

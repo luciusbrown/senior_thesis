@@ -1,0 +1,189 @@
+[
+  {
+    "best_val_acc": 0.8899167437557817,
+    "best_val_loss": 0.24166326937468155,
+    "test_acc": 0.8692971639950678,
+    "best_epoch": 10,
+    "stopped_early": false,
+    "config": {
+      "epochs": 10,
+      "lr": 0.001,
+      "lr_decay": 1e-06,
+      "lr_period": 0,
+      "batch_size": 32
+    },
+    "sweep_param": "epochs",
+    "sweep_value": 10,
+    "sweep_run_idx": 1
+  },
+  {
+    "best_val_acc": 0.9047178538390379,
+    "best_val_loss": 0.2173053972995138,
+    "test_acc": 0.8791615289765722,
+    "best_epoch": 2,
+    "stopped_early": true,
+    "config": {
+      "epochs": 20,
+      "lr": 0.001,
+      "lr_decay": 1e-06,
+      "lr_period": 0,
+      "batch_size": 32
+    },
+    "sweep_param": "epochs",
+    "sweep_value": 20,
+    "sweep_run_idx": 2
+  },
+  {
+    "best_val_acc": 0.9,
+    "best_val_loss": 0.19472749531269073,
+    "test_acc": 0.8458692971639951,
+    "best_epoch": 10,
+    "stopped_early": true,
+    "config": {
+      "epochs": 15,
+      "lr": 0.001,
+      "lr_decay": 1e-06,
+      "lr_period": 0,
+      "batch_size": 64
+    },
+    "sweep_param": "epochs",
+    "sweep_value": 15,
+    "sweep_run_idx": 3
+  },
+  {
+    "best_val_acc": 0.825,
+    "best_val_loss": 0.3699313998222351,
+    "test_acc": 0.7546239210850801,
+    "best_epoch": 27,
+    "stopped_early": false,
+    "config": {
+      "epochs": 30,
+      "lr": 0.0001,
+      "lr_decay": 1e-06,
+      "lr_period": 0,
+      "batch_size": 64
+    },
+    "sweep_param": "lr",
+    "sweep_value": 0.0001,
+    "sweep_run_idx": 4
+  },
+  {
+    "best_val_acc": 0.875,
+    "best_val_loss": 0.25373369455337524,
+    "test_acc": 0.8520345252774353,
+    "best_epoch": 9,
+    "stopped_early": true,
+    "config": {
+      "epochs": 30,
+      "lr": 0.001,
+      "lr_decay": 1e-06,
+      "lr_period": 0,
+      "batch_size": 64
+    },
+    "sweep_param": "lr",
+    "sweep_value": 0.001,
+    "sweep_run_idx": 5
+  },
+  {
+    "best_val_acc": 0.9,
+    "best_val_loss": 0.19307397305965424,
+    "test_acc": 0.8779284833538841,
+    "best_epoch": 10,
+    "stopped_early": true,
+    "config": {
+      "epochs": 30,
+      "lr": 0.01,
+      "lr_decay": 1e-06,
+      "lr_period": 0,
+      "batch_size": 64
+    },
+    "sweep_param": "lr",
+    "sweep_value": 0.01,
+    "sweep_run_idx": 6
+  },
+  {
+    "best_val_acc": 0.9,
+    "best_val_loss": 0.19605916738510132,
+    "test_acc": 0.8655980271270037,
+    "best_epoch": 10,
+    "stopped_early": true,
+    "config": {
+      "epochs": 30,
+      "lr": 0.001,
+      "lr_decay": 1e-06,
+      "lr_period": 0,
+      "batch_size": 64
+    },
+    "sweep_param": "lr_decay",
+    "sweep_value": 1e-06,
+    "sweep_run_idx": 7
+  },
+  {
+    "best_val_acc": 0.9,
+    "best_val_loss": 0.23105064034461975,
+    "test_acc": 0.872996300863132,
+    "best_epoch": 11,
+    "stopped_early": true,
+    "config": {
+      "epochs": 30,
+      "lr": 0.001,
+      "lr_decay": 0.0001,
+      "lr_period": 0,
+      "batch_size": 64
+    },
+    "sweep_param": "lr_decay",
+    "sweep_value": 0.0001,
+    "sweep_run_idx": 8
+  },
+  {
+    "best_val_acc": 0.925,
+    "best_val_loss": 0.2201584279537201,
+    "test_acc": 0.8495684340320592,
+    "best_epoch": 10,
+    "stopped_early": true,
+    "config": {
+      "epochs": 30,
+      "lr": 0.001,
+      "lr_decay": 1e-06,
+      "lr_period": 10,
+      "batch_size": 64
+    },
+    "sweep_param": "lr_period",
+    "sweep_value": 10,
+    "sweep_run_idx": 9
+  },
+  {
+    "best_val_acc": 0.9,
+    "best_val_loss": 0.2466992884874344,
+    "test_acc": 0.843403205918619,
+    "best_epoch": 8,
+    "stopped_early": true,
+    "config": {
+      "epochs": 30,
+      "lr": 0.001,
+      "lr_decay": 1e-06,
+      "lr_period": 30,
+      "batch_size": 64
+    },
+    "sweep_param": "lr_period",
+    "sweep_value": 30,
+    "sweep_run_idx": 10
+  },
+  {
+    "best_val_acc": 0.800,
+    "best_val_loss": 0.7067,
+    "test_acc": 0.792,
+    "best_epoch": 8,
+    "stopped_early": true,
+    "config": {
+      "epochs": 30,
+      "lr": 0.02,
+      "lr_decay": 1e-06,
+      "lr_period": 0,
+      "batch_size": 64
+    },
+    "sweep_param": "lr",
+    "sweep_value": 0.02,
+    "sweep_run_idx": 11
+  }
+]
